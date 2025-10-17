@@ -1,0 +1,15 @@
+@import "tailwindcss";
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="tel"],
+textarea {
+  @apply w-full border my-1 py-2 px-3 rounded-2xl;
+}
+textarea {
+  height: 150px;
+}
+button.primary {
+  @apply bg-rose-500 p-2 w-full text-white rounded-2xl;
+}
